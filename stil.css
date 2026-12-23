@@ -1,0 +1,19 @@
+@font-face{font-family:Russo;src:url(russo.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#1d1210;color:#f7e6cd;font:17px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+a{color:#ffb454}a:focus-visible{outline:3px solid #ffb454;outline-offset:3px}
+h1,h2,.ust b,.dugme{font-family:Russo,"Arial Black",sans-serif;font-weight:400}
+.ust{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 20px;max-width:1120px;margin:auto}
+.kapak{display:block;width:100%;max-height:78vh;object-fit:cover;object-position:50% 25%}
+main{max-width:1120px;margin:auto;padding:0 20px}
+.giris{padding:36px 0 48px;max-width:720px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(22px,3vw,30px);line-height:1.2;margin:0 0 10px;color:#ffc46b}
+p{margin:0 0 14px}
+.dugme{display:inline-block;background:#e0702a;color:#1d1210;padding:12px 22px;border-radius:6px;text-decoration:none;margin-top:8px}
+.not{margin-top:14px;color:#cdb393;font-size:15px}
+.sira{display:grid;grid-template-columns:3fr 2fr;gap:32px;align-items:center;padding:28px 0}
+.sira:nth-of-type(odd) img{order:2}
+.sira img{width:100%;height:auto;border-radius:6px;display:block}
+footer{border-top:1px solid #4a3128;margin-top:40px;padding:24px 20px 40px;text-align:center;color:#cdb393;font-size:15px}
+@media(max-width:760px){.kapak{max-height:none;height:auto}.sira{grid-template-columns:1fr;gap:14px}.sira:nth-of-type(odd) img{order:0}}
